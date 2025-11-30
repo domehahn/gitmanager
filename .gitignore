@@ -1,0 +1,26 @@
+# Binaries
+gitfast
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Go build artifacts
+/dist/
+/bin/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Test coverage
+*.out
+coverage.html
+
+# Temporary files
+*.tmp
+*.temp
